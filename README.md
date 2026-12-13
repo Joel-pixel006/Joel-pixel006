@@ -1,11 +1,11 @@
-# 👋 Hi, I'm Joel Jose
+#  Hi, I'm Joel Jose
 
-🎓 B.Tech Student in Artificial Intelligence & Data Science
-📍 Based in India
+ B.Tech Student in Artificial Intelligence & Data Science
+ Based in India
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I am a passionate and curious AI & Data Science student with a strong interest in building practical, real-world applications. I enjoy exploring how technology can solve meaningful problems, especially in areas like intelligent systems, automation, and data-driven decision-making.
 
@@ -13,7 +13,7 @@ Currently, I am focused on strengthening my fundamentals in software development
 
 ---
 
-## 🛠️ Skills & Technologies
+##  Skills & Technologies
 
 **Languages**
 
@@ -42,7 +42,7 @@ Currently, I am focused on strengthening my fundamentals in software development
 
 ---
 
-## 📌 Projects
+##  Projects
 
 ### 🔹 FactCheck AI
 
@@ -68,7 +68,7 @@ A conversational chatbot with a simple GUI interface.
 
 ---
 
-## 📈 Current Focus
+##  Current Focus
 
 * Building full-stack AI applications
 * Learning React for frontend development
@@ -77,7 +77,7 @@ A conversational chatbot with a simple GUI interface.
 
 ---
 
-## 🎯 Goals
+##  Goals
 
 * Gain industry-level experience through internships
 * Contribute to meaningful tech projects
@@ -86,17 +86,17 @@ A conversational chatbot with a simple GUI interface.
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 * GitHub: *[Your GitHub Link]*
 * LinkedIn: *[Your LinkedIn Link]*
 
 ---
 
-## ⚡ Fun Fact
+##  Fun Fact
 
 I enjoy combining creativity with code — whether it's building intelligent systems, experimenting with new ideas, or exploring how AI can simplify everyday problems.
 
 ---
 
-⭐ *Always learning, always building.*
+Always learning, always building.
